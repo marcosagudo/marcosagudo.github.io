@@ -78,7 +78,7 @@ previsualizar(enlaces[0]);
 // Cambia la captura de FitClub.
 const captura = document.getElementById('captura');
 const textos = {
-  clases: 'Pantalla de clases de FitClub: una tabla con profesor, fecha, aforo y plazas libres de cada clase.',
+  clases: 'Pantalla de clases de FitClub: una tabla con la fecha, el profesor y una barra con las plazas ocupadas de cada clase.',
   socios: 'Pantalla de socios de FitClub: una tabla con nombre, correo y teléfono, y un buscador.',
 };
 const botones = document.querySelectorAll('.vistas button');
