@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marcos Agudo, estudiante de DAM</title>
+<meta name="description" content="Portafolio de Marcos Agudo, estudiante de Desarrollo de Aplicaciones Multiplataforma en Madrid. Busco prácticas desde marzo de 2027.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://diyeii.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://diyeii.github.io/">
+<meta property="og:title" content="Marcos Agudo, estudiante de DAM">
+<meta property="og:description" content="Mis proyectos en Java, Kotlin y SQL. Busco prácticas desde marzo de 2027.">
+<meta property="og:image" content="https://diyeii.github.io/img/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1410'/%3E%3Cpath d='M8 9l7 7-7 7M17 23h8' fill='none' stroke='%234FE38A' stroke-width='3.4'/%3E%3C/svg%3E">
+<link rel="preload" href="letra/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body data-vista="inicio">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<header class="cabecera">
+  <div class="ancho">
+    <h1><a href="#/">Marcos Agudo</a></h1>
+    <p class="lema">Estudiante de Desarrollo de Aplicaciones Multiplataforma. Programo en Java, Kotlin y SQL.</p>
+    <dl class="ficha">
+      <div><dt>Estudios</dt><dd>2.º de DAM, IES Enrique Tierno Galván</dd></div>
+      <div><dt>Prácticas</dt><dd>Desde marzo de 2027</dd></div>
+      <div><dt>Dónde</dt><dd>Getafe, Madrid</dd></div>
+      <div><dt>Contacto</dt><dd><a href="mailto:agudomoreno2007@gmail.com">agudomoreno2007@gmail.com</a></dd></div>
+      <div><dt>Perfiles</dt><dd><a href="https://github.com/diyeii" rel="noopener">GitHub</a> y <a href="https://www.linkedin.com/in/marcos-agudo-moreno-782b3340b" rel="noopener">LinkedIn</a></dd></div>
+    </dl>
+  </div>
+</header>
+
+<nav class="menu" aria-label="Menú">
+  <div class="ancho">
+    <ul>
+      <li><a href="#/proyectos" data-ir="proyectos"><b>Proyectos</b><span>FitClub y Panel de Vida</span></a></li>
+      <li><a href="#/github" data-ir="github"><b>GitHub</b><span>9 trabajos para ver por dentro</span></a></li>
+      <li><a href="#/formacion" data-ir="formacion"><b>Formación</b><span>DAM, inglés B2 y trabajo</span></a></li>
+      <li><a href="#/contacto" data-ir="contacto"><b>Contacto</b><span>Correo, LinkedIn y GitHub</span></a></li>
+    </ul>
+    <div class="previa" aria-hidden="true">
+      <div data-previa="proyectos" class="ve"><img src="img/panel.webp" alt="" width="1800" height="1125"><img src="img/clases.webp" alt="" width="1800" height="1113"></div>
+      <div data-previa="github"><pre id="previa-codigo"></pre></div>
+      <div data-previa="formacion"><p>2.º de DAM</p><p>Inglés B2</p></div>
+      <div data-previa="contacto"><p>Hablamos</p></div>
+    </div>
+  </div>
+</nav>
+
+<main id="contenido" tabindex="-1">
+  <section data-pagina="proyectos">
+    <div class="ancho">
+      <h2>Proyectos</h2>
+      <div class="dos">
+        <a href="#/proyectos/fitclub"><img src="img/clases.webp" alt="" width="1800" height="1113"><h3>FitClub</h3><p>Aplicación de escritorio para llevar un gimnasio. Java, JavaFX y MySQL.</p></a>
+        <a href="#/proyectos/panel"><img src="img/panel.webp" alt="" width="1800" height="1125"><h3>Panel de Vida</h3><p>Mi panel web para organizar el día. HTML, CSS y JavaScript.</p></a>
+      </div>
+      <p class="nota">Ahora estoy empezando <a href="#/github/MAguRevents">MAguRevents</a>, una aplicación Android en Kotlin.</p>
+    </div>
+  </section>
+
+  <section class="fitclub" data-pagina="proyectos/fitclub">
+    <div class="ancho">
+      <a class="volver" href="#/proyectos">Todos los proyectos</a>
+      <div class="entrada">
+        <h2>FitClub</h2>
+        <p>Aplicación de escritorio para que un gimnasio lleve sus socios, sus clases y sus reservas. Fue el proyecto final de 1.º de DAM: un trabajo en grupo en el que programé casi todo el código.</p>
+      </div>
+      <figure>
+        <div class="vistas" role="group" aria-label="Pantalla de FitClub">
+          <button type="button" aria-pressed="true" data-vista="clases">Clases</button>
+          <button type="button" aria-pressed="false" data-vista="socios">Socios</button>
+        </div>
+        <img id="captura" src="img/clases.webp" width="1800" height="1113" loading="lazy" alt="Pantalla de clases de FitClub: una tabla con profesor, fecha, aforo y plazas libres de cada clase.">
+        <figcaption>Pantallas reales de la aplicación, con datos inventados.</figcaption>
+      </figure>
+
+      <div class="regla">
+        <div>
+          <h3>Qué pasa al reservar una plaza</h3>
+          <p>Antes de guardar una reserva, el programa hace tres comprobaciones en la base de datos. Elige un caso y mira dónde se para.</p>
+          <fieldset>
+            <legend>Caso</legend>
+            <label><input type="radio" name="caso" value="0" checked> Pilates, quedan 7 plazas</label>
+            <label><input type="radio" name="caso" value="3"> Boxeo, está completa</label>
+            <label><input type="radio" name="caso" value="2"> Yoga, ya la tiene reservada</label>
+            <label><input type="radio" name="caso" value="1"> Una clase de la semana pasada</label>
+          </fieldset>
+        </div>
+        <div>
+          <ol class="pasos" id="pasos">
+            <li><strong>¿Existe la clase y no ha pasado?</strong><code>SELECT fecha_hora, aforo_max FROM clase WHERE id = ?</code></li>
+            <li><strong>¿El socio ya la tiene reservada?</strong><code>SELECT COUNT(*) FROM reserva WHERE socio_id = ? AND clase_id = ?</code></li>
+            <li><strong>¿Quedan plazas?</strong><code>SELECT COUNT(*) FROM reserva WHERE clase_id = ?</code></li>
+            <li><strong>Guardar la reserva</strong><code>INSERT INTO reserva (socio_id, clase_id, fecha_reserva) VALUES (?, ?, NOW())</code></li>
+          </ol>
+          <p class="resultado" id="resultado" role="status"></p>
+        </div>
+      </div>
+
+      <dl class="datos">
+        <div><dt>Hecho con</dt><dd>Java 21, JavaFX, JDBC, MySQL, Maven y Docker</dd></div>
+        <div><dt>Estructura</dt><dd>Tres módulos: la lógica común, un menú de consola y la aplicación de escritorio</dd></div>
+        <div><dt>Qué mejoraría</dt><dd>Añadir pruebas automáticas y separar la configuración del código</dd></div>
+      </dl>
+      <p class="acciones"><a class="boton" href="https://github.com/diyeii/fitclub-app" rel="noopener">Ver el código en GitHub</a><a class="enlace" href="#/proyectos/panel">Ir a Panel de Vida</a></p>
+    </div>
+  </section>
+
+  <section class="panel" data-pagina="proyectos/panel">
+    <div class="ancho">
+      <a class="volver" href="#/proyectos">Todos los proyectos</a>
+      <div class="entrada">
+        <h2>Panel de Vida</h2>
+        <p>Una página que abro cada mañana y me dice cómo voy: agenda, hábitos, objetivos y las tres cosas importantes del día. Ya tiene una primera versión funcional y la sigo desarrollando.</p>
+      </div>
+      <figure>
+        <img src="img/panel.webp" width="1800" height="1125" loading="lazy" alt="Panel de Vida: saludo del día, agenda por horas y lista con las tres tareas de hoy.">
+        <figcaption>Los datos que se ven son de ejemplo.</figcaption>
+      </figure>
+      <dl class="datos">
+        <div><dt>Hecho con</dt><dd>HTML, CSS y JavaScript, sin librerías. Los gráficos están dibujados en SVG</dd></div>
+        <div><dt>Privacidad</dt><dd>Los datos se quedan en mi ordenador. Al móvil solo va una copia cifrada</dd></div>
+        <div><dt>Pruebas</dt><dd>100 pruebas automáticas, todas correctas</dd></div>
+        <div><dt>Cómo trabajo</dt><dd>Lo desarrollo con Claude Code: defino qué quiero, lo dejo por escrito, y después pruebo y reviso el resultado</dd></div>
+      </dl>
+      <p class="acciones"><span>El código es privado porque es mi panel personal.</span><a class="enlace" href="#/proyectos/fitclub">Ir a FitClub</a></p>
+    </div>
+  </section>
+
+  <section data-pagina="github">
+    <div class="ancho">
+      <div class="titulo"><h2>GitHub</h2><a class="boton" href="https://github.com/diyeii" rel="noopener">Abrir mi perfil</a></div>
+      <div class="visor">
+        <ul class="lista" id="lista" aria-label="Repositorios"></ul>
+        <article class="detalle" id="detalle" aria-live="polite">
+          <a class="volver" href="#/github">Todos los trabajos</a>
+          <h3 id="repo-nombre"></h3>
+          <p class="meta" id="repo-meta"></p>
+          <p id="repo-texto"></p>
+          <figure><figcaption id="repo-archivo"></figcaption><pre tabindex="0" aria-label="Fragmento de código"><code id="repo-codigo"></code></pre></figure>
+          <p class="acciones"><a class="boton" id="repo-enlace" rel="noopener">Ver en GitHub</a><a class="enlace" id="repo-pagina">Ver el proyecto</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="formacion" data-pagina="formacion">
+    <div class="ancho">
+      <h2>Formación y trabajo</h2>
+      <ul>
+        <li><span>2025 a 2027</span><div><strong>Desarrollo de Aplicaciones Multiplataforma</strong><p>IES Enrique Tierno Galván. Ahora en 2.º.</p></div></li>
+        <li><span>2026</span><div><strong>Inglés B2</strong><p>Aptis ESOL General, British Council.</p></div></li>
+        <li><span>Desde 2023</span><div><strong>Monitor de pádel</strong><p>Padel Club Usera. Lo compagino con los estudios.</p></div></li>
+        <li><span>2023 a 2025</span><div><strong>Bachillerato de Ciencias Tecnológicas</strong><p>IES Ignacio Aldecoa.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contacto" data-pagina="contacto">
+    <div class="ancho">
+      <h2>¿Tienes un hueco para prácticas?</h2>
+      <p>Puedo empezar en marzo de 2027.</p>
+      <a class="correo" href="mailto:agudomoreno2007@gmail.com">agudomoreno2007@gmail.com</a>
+      <p class="redes"><a href="https://www.linkedin.com/in/marcos-agudo-moreno-782b3340b" rel="noopener">LinkedIn</a><a href="https://github.com/diyeii" rel="noopener">GitHub</a></p>
+    </div>
+  </section>
+</main>
+<script src="repositorios.js"></script>
+<script src="portafolio.js"></script>
+</body>
+</html>
