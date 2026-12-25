@@ -81,7 +81,7 @@ const textos = {
   clases: 'Pantalla de clases de FitClub: una tabla con profesor, fecha, aforo y plazas libres de cada clase.',
   socios: 'Pantalla de socios de FitClub: una tabla con nombre, correo y teléfono, y un buscador.',
 };
-const botones = document.querySelectorAll('[data-vista]');
+const botones = document.querySelectorAll('.vistas button');
 botones.forEach((boton) => boton.addEventListener('click', () => {
   captura.src = `img/${boton.dataset.vista}.webp`;
   captura.alt = textos[boton.dataset.vista];
