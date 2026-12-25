@@ -25,7 +25,7 @@ function pintarRepositorio(repo) {
   $('repo-texto').textContent = repo.d;
   $('repo-archivo').textContent = repo.a;
   $('repo-codigo').textContent = repo.c;
-  $('repo-enlace').href = `https://github.com/diyeii/${repo.n}`;
+  $('repo-enlace').href = `https://github.com/marcosagudo/${repo.n}`;
   $('repo-pagina').hidden = !repo.p;
   if (repo.p) $('repo-pagina').href = repo.p;
   document.querySelectorAll('.lista a').forEach((a) => {
